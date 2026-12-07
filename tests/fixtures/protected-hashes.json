@@ -202,7 +202,6 @@
     "src/content/posts/zh/links/UTAU_仙人指路.md": "5038c2b3ebcb718e976a5f3eb01027f3516b79c0ec66c1ec66c46ab89813771f",
     "src/content/posts/zh/links/boy-next-door.md": "d1cd1fa30afa9c3bb47417525cf7b0ed55a2dd4728b4d9ed82e7de2d0da07792",
     "src/content/posts/zh/links/friends.md": "85a3f99cb65f4d85a5df98f4455afdd4643a121ad27b10a36c4872d135a00b94",
-    "src/content/posts/zh/links/heart-acg.md": "881d557174bf38dcdae4d4b6d8718b1306ea485d85d9a7bd87549cc5ee047abd",
     "src/content/posts/zh/links/mmd_boy-next-door.md": "838128d8754653a4b0291a8c36f16b3510e818fc21497be0c46736cb5a3451cc",
     "src/content/posts/zh/terms/eulas/mitsukawa-takeshi.md": "707fac9865193d379d6e98140a04bfd0332d67eabb784199a0d673aa0ae15ece",
     "src/content/posts/zh/terms/eulas/nekobamo.md": "766c4e74c6b38b4ba7bde0428586266b8685996c11be4500bbe4044c085b331e",
@@ -225,6 +224,7 @@
     "src/content/posts/zh/voicedbs/utau/nekobamo.md": "bf98c2a3618a7120ac4dab6dc07cdf860083ee04bc110ddf2cb0f9b39878ffe8",
     "src/content/posts/zh/voicedbs/utau/shinne-tatsu_chinese_cvvc_1.3.md": "fc92ecfd021ed367b7565cc8f2e6dad1d7eb440f29ead74cf6d0af52c2552ac8",
     "src/content/posts/zh/voicedbs/utau/shinne-tatsu_japanese_vcv_1.0.md": "0f03cf030dff54e75bb2c0ff97a0925a75da40bf9ec2c7b16784878179c19f29",
-    "src/content/posts/zh/voicedbs/utau/shinne-tatsu_japanese_vcv_beta_0.9.md": "b0c57bc4f17b64b3b1ddda66722e2ace05ce093feb92dc69b28bc022c6b3335e"
+    "src/content/posts/zh/voicedbs/utau/shinne-tatsu_japanese_vcv_beta_0.9.md": "b0c57bc4f17b64b3b1ddda66722e2ace05ce093feb92dc69b28bc022c6b3335e",
+    "src/content/unpublished/zh/links/heart-acg.md": "881d557174bf38dcdae4d4b6d8718b1306ea485d85d9a7bd87549cc5ee047abd"
   }
 }

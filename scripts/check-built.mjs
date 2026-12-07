@@ -246,9 +246,14 @@ for (const file of walk(postsRoot)) {
   assert(existsUrl(route), `missing post route from source file: ${route}`);
 }
 
-const oldRoutes = JSON.parse(readFileSync(join(root, 'tests/fixtures/old-post-routes.json'), 'utf8')).routes;
+const { routes: oldRoutes, withdrawnRoutes } = JSON.parse(
+  readFileSync(join(root, 'tests/fixtures/old-post-routes.json'), 'utf8'),
+);
 for (const route of oldRoutes) {
   assert(existsUrl(route), `protected old post URL missing: ${route}`);
+}
+for (const route of withdrawnRoutes) {
+  assert(!existsUrl(route), `withdrawn post is still published: ${route}`);
 }
 
 // ── HTML link / alternate integrity ─────────────────────────────────

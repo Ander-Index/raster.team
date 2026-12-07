@@ -31,7 +31,6 @@
     "/posts/demo/demo-theme-features/",
     "/posts/links/boy-next-door/",
     "/posts/links/friends/",
-    "/posts/links/heart-acg/",
     "/posts/links/mmd_boy-next-door/",
     "/posts/links/utau_仙人指路/",
     "/posts/terms/eulas/mitsukawa-takeshi/",
@@ -55,5 +54,8 @@
     "/posts/voicedbs/utau/shinne-tatsu_chinese_cvvc_13/",
     "/posts/voicedbs/utau/shinne-tatsu_japanese_vcv_10/",
     "/posts/voicedbs/utau/shinne-tatsu_japanese_vcv_beta_09/"
+  ],
+  "withdrawnRoutes": [
+    "/posts/links/heart-acg/"
   ]
 }
